@@ -1,0 +1,91 @@
+2025-11-24 15:00:03,510 - INFO - LangGraph Agent started. Log file: logs/agent_20251124_150003.log
+2025-11-24 15:00:03,577 - INFO -  Building LangGraph Agent with MCP tools...
+2025-11-24 15:00:04,815 - INFO -  Agent built successfully with all MCP tools.
+2025-11-24 15:00:17,342 - INFO -  Received query: 'what is the weather in bangalore?'
+2025-11-24 15:00:18,633 - INFO -  Tool selected: get_weather
+2025-11-24 15:00:18,634 - INFO - Input: {'city': 'bangalore'}
+2025-11-24 15:00:24,405 - INFO -  Tool finished. Output preview: content='bangalore: ⛅️  +27°C\n' name='get_weather' tool_call_id='bfe9ee1c-7f89-4d99-94ca-c8dad270ee77'...
+
+2025-11-24 15:00:25,287 - INFO - Response generated successfully using tool: get_weather
+2025-11-24 15:01:00,447 - INFO -  Received query: 'what is artificial intelligence?'
+2025-11-24 15:01:01,412 - INFO -  Tool selected: tavily_search
+2025-11-24 15:01:01,412 - INFO - Input: {'query': 'what is artificial intelligence?'}
+2025-11-24 15:01:04,165 - INFO -  Tool finished. Output preview: content='1. Artificial intelligence - Wikipedia\n   https://en.wikipedia.org/wiki/Artificial_intelligence\n   Artificial intelligence (AI) is the capability of computational systems to perform tasks t...
+
+2025-11-24 15:01:05,302 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 15:01:14,812 - INFO -  Received query: 'what is cisco ncs 1014?'
+2025-11-24 15:01:15,779 - INFO -  Tool selected: tavily_search
+2025-11-24 15:01:15,779 - INFO - Input: {'query': 'cisco ncs 1014'}
+2025-11-24 15:01:18,970 - INFO -  Tool finished. Output preview: content='1. Configuration Guide for Cisco NCS 1014, IOS XR Release 24.3.x\n   https://www.cisco.com/c/en/us/td/docs/optical/ncs1014/243x/configuration/guide/b-configuration-guide-ncs1014-r243x/m-ncs-1...
+
+2025-11-24 15:01:19,964 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 15:01:39,638 - INFO -  Received query: 'what is cisco ncs 1014 of alarm feature?'
+2025-11-24 15:01:40,582 - INFO -  Tool selected: zoya_chat
+2025-11-24 15:01:40,583 - INFO - Input: {'query': 'cisco ncs 1014 alarm feature'}
+2025-11-24 15:01:44,110 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Error: [WinError 10061] No connection could be made because the target machine actively refused it"\n    }\n  ]\n}' name='zoya_...
+
+2025-11-24 15:01:45,102 - INFO - Response generated successfully using tool: zoya_chat
+2025-11-24 15:03:36,970 - INFO -  Received query: 'what is cisco ncs 1014 of alarm feature?'
+2025-11-24 15:03:38,049 - INFO -  Tool selected: zoya_chat
+2025-11-24 15:03:38,050 - INFO - Input: {'query': 'cisco ncs 1014 alarm feature'}
+2025-11-24 15:03:41,512 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Error: [WinError 10061] No connection could be made because the target machine actively refused it"\n    }\n  ]\n}' name='zoya_...
+
+2025-11-24 15:03:42,431 - INFO - Response generated successfully using tool: zoya_chat
+2025-11-24 15:04:50,547 - INFO -  Received query: 'what is cisco ncs 1014 of alarm feature?'
+2025-11-24 15:04:51,488 - INFO -  Tool selected: zoya_chat
+2025-11-24 15:04:51,489 - INFO - Input: {'query': 'cisco ncs 1014 alarm feature'}
+2025-11-24 15:05:05,274 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Backend returned non-JSON: The provided text consists only of copyright notices and page numbers. It does not contain any infor...
+
+2025-11-24 15:05:06,297 - INFO - Response generated successfully using tool: zoya_chat
+2025-11-24 15:06:57,624 - INFO -  Received query: 'what is cisco ncs 1014 of alarm feature?'
+2025-11-24 15:06:59,469 - INFO -  Tool selected: zoya_chat
+2025-11-24 15:06:59,470 - INFO - Input: {'query': 'cisco ncs 1014 alarm feature'}
+2025-11-24 15:07:13,677 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: The provided text consists of copyright notices and page numbers and does not contain information about the Cisco NCS...
+
+2025-11-24 15:07:15,022 - INFO - Response generated successfully using tool: zoya_chat
+2025-11-24 15:09:15,469 - INFO -  Received query: 'what is cisco ncs 1014 of alarm feature?'
+2025-11-24 15:09:16,365 - INFO -  Tool selected: zoya_chat
+2025-11-24 15:09:16,365 - INFO - Input: {'query': 'cisco ncs 1014 alarm feature'}
+2025-11-24 15:09:23,496 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: The provided text consists solely of Cisco Systems, Inc. copyright information and page numbers. It does not contain ...
+
+2025-11-24 15:09:24,408 - INFO - Response generated successfully using tool: zoya_chat
+2025-11-24 15:09:28,629 - INFO -  Received query: 'what is cisco ncs 1014 of alarm feature?'
+2025-11-24 15:09:29,523 - INFO -  Tool selected: zoya_chat
+2025-11-24 15:09:29,523 - INFO - Input: {'query': 'cisco ncs 1014 alarm feature'}
+2025-11-24 15:09:36,629 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: The provided text does not contain any information about the Cisco NCS 1014 alarm features. The text consists only of...
+
+2025-11-24 15:09:37,723 - INFO - Response generated successfully using tool: zoya_chat
+2025-11-24 15:10:31,649 - INFO -  Received query: 'what is cisco ncs 1014 of alarm feature?'
+2025-11-24 15:10:32,585 - INFO -  Tool selected: zoya_chat
+2025-11-24 15:10:32,586 - INFO - Input: {'query': 'cisco ncs 1014 alarm feature'}
+2025-11-24 15:10:42,779 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: The provided text excerpts [Page 1, 4, and 8 of 7] contain only copyright information and page numbering. They do not...
+
+2025-11-24 15:10:44,527 - INFO - Response generated successfully using tool: zoya_chat
+2025-11-24 15:11:50,095 - INFO -  Received query: 'what is an optical fibre?'
+2025-11-24 15:11:51,053 - INFO -  Tool selected: zoya_chat
+2025-11-24 15:11:51,053 - INFO - Input: {'query': 'what is an optical fibre?'}
+2025-11-24 15:11:58,397 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: Based on the provided text, there is no definition of what an optical fibre is. The text mentions a \\"SONET optical ...
+
+2025-11-24 15:11:59,362 - INFO -  Tool selected: tavily_search
+2025-11-24 15:11:59,362 - INFO - Input: {'query': 'what is an optical fibre?'}
+2025-11-24 15:12:02,150 - INFO -  Tool finished. Output preview: content="1. Optical fiber - Wikipedia\n   https://en.wikipedia.org/wiki/Optical_fiber\n   An optical fiber, or optical fibre, is a flexible glass or plastic fiber that can transmit light from one end ...
+
+2025-11-24 15:12:03,026 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 15:12:18,759 - INFO -  Received query: 'what is an optical fibre?'
+2025-11-24 15:12:19,686 - INFO -  Tool selected: zoya_chat
+2025-11-24 15:12:19,686 - INFO - Input: {'query': 'what is an optical fibre?'}
+2025-11-24 15:12:25,973 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: Based on the provided text, there is no definition or explanation of what an \\"optical fibre\\" is. The document men...
+
+2025-11-24 15:12:27,046 - INFO -  Tool selected: tavily_search
+2025-11-24 15:12:27,046 - INFO - Input: {'query': 'what is an optical fibre?'}
+2025-11-24 15:12:29,139 - INFO -  Tool finished. Output preview: content="1. Optical fiber - Wikipedia\n   https://en.wikipedia.org/wiki/Optical_fiber\n   An optical fiber, or optical fibre, is a flexible glass or plastic fiber that can transmit light from one end ...
+
+2025-11-24 15:12:30,170 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 15:41:31,112 - ERROR - Error: 
+Traceback (most recent call last):
+  File "C:\Users\Chaithra.naik\OneDrive - VCTI\Desktop\MCP\MCP\client.py", line 124, in run_agent
+    query = input("\n Enter your query: ").strip()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+EOFError
+2025-11-24 15:41:31,116 - INFO -  Closing LangGraph Agent...
+2025-11-24 15:41:31,116 - INFO -  Agent closed successfully.

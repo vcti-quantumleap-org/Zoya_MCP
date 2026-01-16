@@ -1,0 +1,12 @@
+mcp==1.10.1
+fastmcp
+langgraph
+langchain-mcp-adapters
+langchain-google-genai
+httpx
+httpx-sse
+uvicorn
+python-dotenv
+requests
+
+ 

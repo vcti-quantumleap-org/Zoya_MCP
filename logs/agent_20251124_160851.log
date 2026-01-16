@@ -1,0 +1,25 @@
+2025-11-24 16:08:51,297 - INFO - LangGraph Agent started. Log file: logs/agent_20251124_160851.log
+2025-11-24 16:08:51,322 - INFO -  Building LangGraph Agent with MCP tools...
+2025-11-24 16:08:52,655 - INFO -  Agent built successfully with all MCP tools.
+2025-11-24 16:09:05,464 - INFO -  Received query: 'what is an optical fibre?'
+2025-11-24 16:09:06,661 - INFO -  Tool selected: zoya_chat
+2025-11-24 16:09:06,661 - INFO - Input: {'query': 'what is an optical fibre?'}
+2025-11-24 16:09:13,437 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: I\'m sorry, but the provided text does not contain a definition of an optical fibre. It refers to a \\"SONET optical ...
+
+2025-11-24 16:09:14,326 - INFO -  Tool selected: zoya_chat
+2025-11-24 16:09:14,327 - INFO - Input: {'query': 'Explain how optical fibers work'}
+2025-11-24 16:09:21,648 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: Based on the provided text, there is no explanation of how optical fibers work. The document discusses a \\"Cisco ONS...
+
+2025-11-24 16:09:22,697 - INFO -  Tool selected: tavily_search
+2025-11-24 16:09:22,697 - INFO - Input: {'query': 'how do optical fibres work?'}
+2025-11-24 16:09:25,457 - INFO -  Tool finished. Output preview: content="1. what exactly are optical fibre? How does it work to provide internet in ...\n   https://www.reddit.com/r/explainlikeimfive/comments/1hdeuag/eli5_what_exactly_are_optical_fibre_how_does_it/...
+
+2025-11-24 16:09:26,531 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 16:15:11,336 - ERROR - Error: 
+Traceback (most recent call last):
+  File "C:\Users\Chaithra.naik\OneDrive - VCTI\Desktop\MCP\MCP\client.py", line 124, in run_agent
+    query = input("\n Enter your query: ").strip()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+EOFError
+2025-11-24 16:15:11,337 - INFO -  Closing LangGraph Agent...
+2025-11-24 16:15:11,337 - INFO -  Agent closed successfully.

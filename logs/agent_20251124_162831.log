@@ -1,0 +1,85 @@
+2025-11-24 16:28:31,030 - INFO - LangGraph Agent started. Log file: logs/agent_20251124_162831.log
+2025-11-24 16:28:31,051 - INFO -  Building LangGraph Agent with MCP tools...
+2025-11-24 16:28:32,526 - INFO -  Agent built successfully with all MCP tools.
+2025-11-24 16:28:37,020 - INFO -  Received query: 'add 3 and 4 and 5'
+2025-11-24 16:28:38,099 - INFO - Response generated successfully using tool: No tool selected
+2025-11-24 16:28:46,584 - INFO -  Received query: 'multiply 3 and 4 and 5'
+2025-11-24 16:28:47,429 - INFO -  Tool selected: multiply
+2025-11-24 16:28:47,429 - INFO - Input: {'a': 3, 'b': 4}
+2025-11-24 16:28:48,531 - INFO -  Tool finished. Output preview: content='12' name='multiply' tool_call_id='c4582109-7c01-43ad-ae17-8d4328344d5b'...
+
+2025-11-24 16:28:49,372 - INFO -  Tool selected: multiply
+2025-11-24 16:28:49,372 - INFO - Input: {'a': 12, 'b': 5}
+2025-11-24 16:28:50,569 - INFO -  Tool finished. Output preview: content='60' name='multiply' tool_call_id='8670b331-1d45-4652-8167-0304e1cdb812'...
+
+2025-11-24 16:28:51,461 - INFO - Response generated successfully using tool: multiply
+2025-11-24 16:29:33,930 - INFO -  Received query: 'whats an optical networking ?'
+2025-11-24 16:29:34,856 - INFO -  Tool selected: zoya_chat
+2025-11-24 16:29:34,856 - INFO - Input: {'query': 'explain what is optical networking'}
+2025-11-24 16:29:44,413 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: The provided text doesn\'t offer a direct definition of \\"optical networking.\\"\\n\\nHowever, it strongly points to...
+
+2025-11-24 16:29:45,814 - INFO - Response generated successfully using tool: zoya_chat
+2025-11-24 17:22:58,225 - INFO -  Received query: 'what is an optical devices?'
+2025-11-24 17:22:59,265 - INFO -  Tool selected: zoya_chat
+2025-11-24 17:22:59,265 - INFO - Input: {'query': 'what is an optical device'}
+2025-11-24 17:23:07,577 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: Based on the provided text, a direct definition of an \\"optical device\\" is not given.\\n\\nHowever, the text menti...
+
+2025-11-24 17:23:08,983 - INFO - Response generated successfully using tool: zoya_chat
+2025-11-24 17:25:43,570 - INFO -  Received query: 'What are the main parts of an optical fiber?'
+2025-11-24 17:25:44,723 - INFO -  Tool selected: zoya_chat
+2025-11-24 17:25:44,723 - INFO - Input: {'query': 'What are the main parts of an optical fiber?'}
+2025-11-24 17:25:52,186 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: The provided text describes the **Cisco ONS 15454 SONET 12-Port DS-3 Transmultiplexer Card** and its features and ben...
+
+2025-11-24 17:25:53,309 - INFO - Response generated successfully using tool: zoya_chat
+2025-11-24 17:26:15,980 - INFO -  Received query: 'yes'
+2025-11-24 17:26:16,787 - INFO - Response generated successfully using tool: zoya_chat
+2025-11-24 17:26:23,885 - INFO -  Received query: 'What is Total Internal Reflection?'
+2025-11-24 17:26:24,914 - INFO -  Tool selected: zoya_chat
+2025-11-24 17:26:24,918 - INFO - Input: {'query': 'What is Total Internal Reflection?'}
+2025-11-24 17:26:31,981 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: The provided text describes the features and applications of the Cisco ONS 15454 12-Port DS-3 Transmultiplexer Card, ...
+
+2025-11-24 17:26:32,940 - INFO -  Tool selected: tavily_search
+2025-11-24 17:26:32,942 - INFO - Input: {'query': 'What is Total Internal Reflection?'}
+2025-11-24 17:26:36,054 - INFO -  Tool finished. Output preview: content='1. Total internal reflection - Wikipedia\n   https://en.wikipedia.org/wiki/Total_internal_reflection\n   In physics, **total internal reflection** (**TIR**) is the phenomenon in which waves a...
+
+2025-11-24 17:26:37,269 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 17:27:05,195 - INFO -  Received query: 'What is numerical aperture (NA)?'
+2025-11-24 17:27:06,368 - INFO -  Tool selected: zoya_chat
+2025-11-24 17:27:06,371 - INFO - Input: {'query': 'What is numerical aperture (NA)?'}
+2025-11-24 17:27:14,076 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: I am sorry, but the provided text does not contain any information about \\"numerical aperture (NA)\\". The document ...
+
+2025-11-24 17:27:14,975 - INFO -  Tool selected: tavily_search
+2025-11-24 17:27:14,975 - INFO - Input: {'query': 'What is numerical aperture (NA)?'}
+2025-11-24 17:27:17,869 - INFO -  Tool finished. Output preview: content='1. Numerical aperture - Wikipedia\n   https://en.wikipedia.org/wiki/Numerical_aperture\n   In optics, the **numerical aperture** (**NA**) of an optical system is a dimensionless number that c...
+
+2025-11-24 17:27:18,978 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 17:29:08,650 - INFO -  Received query: 'What is attenuation in optical fiber?'
+2025-11-24 17:29:09,801 - INFO -  Tool selected: zoya_chat
+2025-11-24 17:29:09,808 - INFO - Input: {'query': 'What is attenuation in optical fiber?'}
+2025-11-24 17:29:16,704 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: The provided text does not contain a definition of \\"attenuation in optical fiber.\\" The text primarily describes t...
+
+2025-11-24 17:29:17,777 - INFO -  Tool selected: zoya_chat
+2025-11-24 17:29:17,777 - INFO - Input: {'query': 'Define attenuation in optical fiber.'}
+2025-11-24 17:29:25,116 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: The provided text does not define \\"attenuation in optical fiber.\\" It focuses on the features and applications of ...
+
+2025-11-24 17:29:26,321 - INFO - Response generated successfully using tool: zoya_chat
+2025-11-24 17:33:09,081 - INFO -  Received query: 'What are the causes of attenuation?'
+2025-11-24 17:33:10,418 - INFO - Response generated successfully using tool: zoya_chat
+2025-11-24 17:33:27,097 - INFO -  Received query: 'What are single-mode and multi-mode fibers?'
+2025-11-24 17:33:28,144 - INFO -  Tool selected: zoya_chat
+2025-11-24 17:33:28,144 - INFO - Input: {'query': 'What are single-mode and multi-mode fibers?'}
+2025-11-24 17:33:35,141 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: This document does not contain information about single-mode and multi-mode fibers."\n    }\n  ]\n}' name='zoya_chat'...
+
+2025-11-24 17:33:36,339 - INFO -  Tool selected: tavily_search
+2025-11-24 17:33:36,339 - INFO - Input: {'query': 'single-mode and multi-mode fibers'}
+2025-11-24 17:33:39,592 - INFO -  Tool finished. Output preview: content="1. Singlemode vs Multimode Fiber Optic Cable - trueCABLE\n   https://www.truecable.com/blogs/cable-academy/single-vs-multi-mode-fiber-optic?srsltid=AfmBOoq6EjFcEJx9Dis6kfMryI0ZDP3pxbRWFA_3TgG...
+
+2025-11-24 17:33:40,671 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 17:53:41,746 - ERROR - Error: 
+Traceback (most recent call last):
+  File "C:\Users\Chaithra.naik\OneDrive - VCTI\Desktop\MCP\MCP\client.py", line 124, in run_agent
+    query = input("\n Enter your query: ").strip()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+EOFError
+2025-11-24 17:53:41,749 - INFO -  Closing LangGraph Agent...
+2025-11-24 17:53:41,749 - INFO -  Agent closed successfully.

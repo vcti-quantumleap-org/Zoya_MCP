@@ -1,0 +1,4 @@
+2025-11-24 16:28:50,506 - __main__ - INFO - Logging started. Log file: logs/server_20251124_162850.log
+2025-11-24 16:28:50,535 - __main__ - INFO - Starting MCP Server with stdio transport...
+2025-11-24 16:28:50,553 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-24 16:28:50,556 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest

@@ -1,0 +1,53 @@
+2025-11-24 15:41:41,281 - INFO - LangGraph Agent started. Log file: logs/agent_20251124_154141.log
+2025-11-24 15:41:41,302 - INFO -  Building LangGraph Agent with MCP tools...
+2025-11-24 15:41:42,356 - INFO -  Agent built successfully with all MCP tools.
+2025-11-24 15:41:59,791 - INFO -  Received query: 'what is an optial fibre?'
+2025-11-24 15:42:01,369 - INFO -  Tool selected: zoya_chat
+2025-11-24 15:42:01,369 - INFO - Input: {'query': 'what is an optical fibre'}
+2025-11-24 15:42:12,807 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: Based on the provided text, there is no direct definition of what an \\"optical fibre\\" is.\\n\\nThe document mentio...
+
+2025-11-24 15:42:13,851 - INFO -  Tool selected: zoya_chat
+2025-11-24 15:42:13,851 - INFO - Input: {'query': 'Explain how optical fibers work'}
+2025-11-24 15:42:21,184 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: The provided text describes a \\"Cisco ONS 15454 SONET 12-Port DS-3 Transmultiplexer Card\\" and mentions that a \\"c...
+
+2025-11-24 15:42:22,407 - INFO -  Tool selected: tavily_search
+2025-11-24 15:42:22,408 - INFO - Input: {'query': 'how do optical fibres work'}
+2025-11-24 15:42:25,491 - INFO -  Tool finished. Output preview: content="1. what exactly are optical fibre? How does it work to provide internet in ...\n   https://www.reddit.com/r/explainlikeimfive/comments/1hdeuag/eli5_what_exactly_are_optical_fibre_how_does_it/...
+
+2025-11-24 15:42:26,782 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 15:44:21,658 - INFO -  Received query: 'what is an optial fibre?'
+2025-11-24 15:44:22,551 - INFO -  Tool selected: zoya_chat
+2025-11-24 15:44:22,551 - INFO - Input: {'query': 'what is an optical fibre'}
+2025-11-24 15:44:28,927 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: This document mentions \\"SONET optical line (OC-n)\\" but does not provide a definition or explanation of what an op...
+
+2025-11-24 15:44:30,032 - INFO -  Tool selected: zoya_chat
+2025-11-24 15:44:30,032 - INFO - Input: {'query': 'Explain how optical fibers work'}
+2025-11-24 15:44:36,524 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: The provided text mentions \\"SONET optical line (OC-n)\\" as a way to receive a channelized DS-3 signal, indicating ...
+
+2025-11-24 15:44:37,513 - INFO -  Tool selected: tavily_search
+2025-11-24 15:44:37,513 - INFO - Input: {'query': 'how do optical fibres work'}
+2025-11-24 15:44:39,691 - INFO -  Tool finished. Output preview: content="1. what exactly are optical fibre? How does it work to provide internet in ...\n   https://www.reddit.com/r/explainlikeimfive/comments/1hdeuag/eli5_what_exactly_are_optical_fibre_how_does_it/...
+
+2025-11-24 15:44:49,600 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 15:45:57,268 - INFO -  Received query: 'what is an optical fibre?'
+2025-11-24 15:46:02,186 - INFO -  Tool selected: zoya_chat
+2025-11-24 15:46:02,188 - INFO - Input: {'query': 'what is an optical fibre?'}
+2025-11-24 15:46:08,495 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: Based on the provided text, there is no definition of what an optical fibre is. The text mentions \\"SONET optical li...
+
+2025-11-24 15:46:09,426 - INFO -  Tool selected: zoya_chat
+2025-11-24 15:46:09,427 - INFO - Input: {'query': 'Explain how optical fibers work'}
+2025-11-24 15:46:17,765 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: The provided text mentions \\"SONET optical line (OC-n)\\" in the context of receiving a channelized DS-3 signal, ind...
+
+2025-11-24 15:46:18,555 - INFO -  Tool selected: tavily_search
+2025-11-24 15:46:18,555 - INFO - Input: {'query': 'how do optical fibres work?'}
+2025-11-24 15:46:21,010 - INFO -  Tool finished. Output preview: content="1. what exactly are optical fibre? How does it work to provide internet in ...\n   https://www.reddit.com/r/explainlikeimfive/comments/1hdeuag/eli5_what_exactly_are_optical_fibre_how_does_it/...
+
+2025-11-24 15:46:22,247 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 15:51:41,429 - ERROR - Error: 
+Traceback (most recent call last):
+  File "C:\Users\Chaithra.naik\OneDrive - VCTI\Desktop\MCP\MCP\client.py", line 124, in run_agent
+    query = input("\n Enter your query: ").strip()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+EOFError
+2025-11-24 15:51:41,431 - INFO -  Closing LangGraph Agent...
+2025-11-24 15:51:41,431 - INFO -  Agent closed successfully.

@@ -1,0 +1,37 @@
+2025-11-24 15:52:02,303 - INFO - LangGraph Agent started. Log file: logs/agent_20251124_155202.log
+2025-11-24 15:52:02,323 - INFO -  Building LangGraph Agent with MCP tools...
+2025-11-24 15:52:03,302 - INFO -  Agent built successfully with all MCP tools.
+2025-11-24 15:52:12,985 - INFO -  Received query: 'what is an cisco ncs 1014?'
+2025-11-24 15:52:14,247 - INFO -  Tool selected: tavily_search
+2025-11-24 15:52:14,248 - INFO - Input: {'query': 'cisco ncs 1014'}
+2025-11-24 15:52:16,351 - INFO -  Tool finished. Output preview: content='1. Configuration Guide for Cisco NCS 1014, IOS XR Release 24.3.x\n   https://www.cisco.com/c/en/us/td/docs/optical/ncs1014/243x/configuration/guide/b-configuration-guide-ncs1014-r243x/m-ncs-1...
+
+2025-11-24 15:52:17,461 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 15:52:33,992 - INFO -  Received query: 'what is cisco ncs 1014 for alarm feature?'
+2025-11-24 15:52:34,898 - INFO -  Tool selected: tavily_search
+2025-11-24 15:52:34,899 - INFO - Input: {'query': 'cisco ncs 1014 alarm features'}
+2025-11-24 15:52:37,887 - INFO -  Tool finished. Output preview: content='1. Cisco Network Convergence System 1014 Data Sheet\n   https://www.cisco.com/c/en/us/products/collateral/optical-networking/network-convergence-system-1000-series/network-convergence-system-...
+
+2025-11-24 15:52:39,165 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 15:52:56,948 - INFO -  Received query: 'what is optical fibre?'
+2025-11-24 15:52:57,967 - INFO -  Tool selected: zoya_chat
+2025-11-24 15:52:57,967 - INFO - Input: {'query': 'What is an optical fibre?'}
+2025-11-24 15:53:04,923 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: Based on the provided text, there is no definition of what an \\"optical fibre\\" is.\\n\\nThe text mentions \\"SONET...
+
+2025-11-24 15:53:05,932 - INFO -  Tool selected: zoya_chat
+2025-11-24 15:53:05,932 - INFO - Input: {'query': 'Explain how optical fibers work'}
+2025-11-24 15:53:13,383 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: The provided text describes a \\"Cisco ONS 15454 SONET 12-Port DS-3 Transmultiplexer Card\\" and mentions that a \\"c...
+
+2025-11-24 15:53:14,417 - INFO -  Tool selected: zoya_chat
+2025-11-24 15:53:14,417 - INFO - Input: {'query': 'What is an optical fibre? Explain how optical fibers work'}
+2025-11-24 15:53:21,084 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: The provided text mentions \\"SONET optical line (OC-n)\\" in the context of the Cisco ONS 15454 system, indicating t...
+
+2025-11-24 15:53:22,070 - INFO - Response generated successfully using tool: zoya_chat
+2025-11-24 15:54:27,800 - ERROR - Error: 
+Traceback (most recent call last):
+  File "C:\Users\Chaithra.naik\OneDrive - VCTI\Desktop\MCP\MCP\client.py", line 124, in run_agent
+    query = input("\n Enter your query: ").strip()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+EOFError
+2025-11-24 15:54:27,800 - INFO -  Closing LangGraph Agent...
+2025-11-24 15:54:27,801 - INFO -  Agent closed successfully.

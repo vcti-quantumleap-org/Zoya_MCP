@@ -1,0 +1,11 @@
+2025-11-24 15:54:43,044 - INFO - LangGraph Agent started. Log file: logs/agent_20251124_155443.log
+2025-11-24 15:54:43,060 - INFO -  Building LangGraph Agent with MCP tools...
+2025-11-24 15:54:44,049 - INFO -  Agent built successfully with all MCP tools.
+2025-11-24 16:07:15,312 - ERROR - Error: 
+Traceback (most recent call last):
+  File "C:\Users\Chaithra.naik\OneDrive - VCTI\Desktop\MCP\MCP\client.py", line 124, in run_agent
+    query = input("\n Enter your query: ").strip()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+EOFError
+2025-11-24 16:07:15,312 - INFO -  Closing LangGraph Agent...
+2025-11-24 16:07:15,314 - INFO -  Agent closed successfully.

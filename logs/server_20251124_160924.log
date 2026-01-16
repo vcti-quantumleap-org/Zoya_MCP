@@ -1,0 +1,5 @@
+2025-11-24 16:09:24,123 - __main__ - INFO - Logging started. Log file: logs/server_20251124_160924.log
+2025-11-24 16:09:24,137 - __main__ - INFO - Starting MCP Server with stdio transport...
+2025-11-24 16:09:24,151 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-24 16:09:25,431 - httpx - INFO - HTTP Request: POST https://api.tavily.com/search "HTTP/1.1 200 OK"
+2025-11-24 16:09:25,441 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest

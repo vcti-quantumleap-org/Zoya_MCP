@@ -1,0 +1,77 @@
+2025-11-24 16:15:21,200 - INFO - LangGraph Agent started. Log file: logs/agent_20251124_161521.log
+2025-11-24 16:15:21,224 - INFO -  Building LangGraph Agent with MCP tools...
+2025-11-24 16:15:22,455 - INFO -  Agent built successfully with all MCP tools.
+2025-11-24 16:15:28,023 - INFO -  Received query: 'what is an optical fibre'
+2025-11-24 16:15:28,976 - INFO -  Tool selected: zoya_chat
+2025-11-24 16:15:28,976 - INFO - Input: {'query': 'what is an optical fibre'}
+2025-11-24 16:15:37,627 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: Based on the provided text, an optical fibre is referred to as a \\"SONET optical line (OC-n).\\" It is used to recei...
+
+2025-11-24 16:15:38,816 - INFO - Response generated successfully using tool: zoya_chat
+2025-11-24 16:16:12,607 - INFO -  Received query: 'what is cisco ncs 1014 for alarm feature?'
+2025-11-24 16:16:13,672 - INFO -  Tool selected: zoya_chat
+2025-11-24 16:16:13,672 - INFO - Input: {'query': 'cisco ncs 1014 alarm feature'}
+2025-11-24 16:16:21,490 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: The provided text contains only copyright information and page numbers, and does not describe the alarm features of t...
+
+2025-11-24 16:16:22,688 - INFO - Response generated successfully using tool: zoya_chat
+2025-11-24 16:16:57,965 - INFO -  Received query: 'what is an artificial intelligence?'
+2025-11-24 16:16:58,975 - INFO -  Tool selected: tavily_search
+2025-11-24 16:16:58,976 - INFO - Input: {'query': 'what is an artificial intelligence?'}
+2025-11-24 16:17:02,188 - INFO -  Tool finished. Output preview: content='1. Artificial intelligence - Wikipedia\n   https://en.wikipedia.org/wiki/Artificial_intelligence\n   Artificial intelligence (AI) is the capability of computational systems to perform tasks t...
+
+2025-11-24 16:17:03,295 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 16:17:14,924 - INFO -  Received query: 'what is an thread opration?'
+2025-11-24 16:17:16,094 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 16:17:40,884 - INFO -  Received query: 'can you write the program for adding two number?'
+2025-11-24 16:17:41,825 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 16:18:06,704 - INFO -  Received query: 'can you write the code for multiply two numbers in python?'
+2025-11-24 16:18:07,950 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 16:18:22,475 - INFO -  Received query: '2 and 3'
+2025-11-24 16:18:23,436 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 16:19:05,038 - INFO -  Received query: 'what is meant by regularization?'
+2025-11-24 16:19:06,276 - INFO -  Tool selected: tavily_search
+2025-11-24 16:19:06,278 - INFO - Input: {'query': 'what is meant by regularization in machine learning?'}
+2025-11-24 16:19:09,326 - INFO -  Tool finished. Output preview: content='1. Regularization in Machine Learning | by Rishabh Singh - Medium\n   https://medium.com/@RobuRishabh/regularization-in-machine-learning-79e2f87ce898\n   Regularization is a technique used in...
+
+2025-11-24 16:19:10,570 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 16:24:25,009 - INFO -  Received query: 'what is deep learning?'
+2025-11-24 16:24:26,075 - INFO -  Tool selected: tavily_search
+2025-11-24 16:24:26,075 - INFO - Input: {'query': 'what is deep learning?'}
+2025-11-24 16:24:29,710 - INFO -  Tool finished. Output preview: content='1. Deep learning: The mechanics of magic - ISO\n   https://www.iso.org/artificial-intelligence/deep-learning\n   But what is deep learning? Often abbreviated to DL, deep learning is a subset ...
+
+2025-11-24 16:24:30,790 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 16:24:41,799 - INFO -  Received query: 'what is alarm features?'
+2025-11-24 16:24:42,873 - INFO - Response generated successfully using tool: tavily_search
+2025-11-24 16:25:04,131 - INFO -  Received query: 'what is an cisco ncs 1014 for alarm feature?'
+2025-11-24 16:25:05,108 - INFO -  Tool selected: zoya_chat
+2025-11-24 16:25:05,108 - INFO - Input: {'query': 'cisco ncs 1014 alarm feature'}
+2025-11-24 16:25:12,101 - INFO -  Tool finished. Output preview: content='{\n  "content": [\n    {\n      "type": "text",\n      "text": "Response: The provided text consists only of copyright information and page numbers. It does not contain any information regard...
+
+2025-11-24 16:25:13,308 - INFO - Response generated successfully using tool: zoya_chat
+2025-11-24 16:25:42,735 - INFO -  Received query: 'what is the weather in udupi?'
+2025-11-24 16:25:43,738 - INFO -  Tool selected: get_weather
+2025-11-24 16:25:43,738 - INFO - Input: {'city': 'udupi'}
+2025-11-24 16:25:56,152 - INFO -  Tool finished. Output preview: content='udupi: ⛅️  +30°C\n' name='get_weather' tool_call_id='96c5eac1-6616-44b0-86cb-da6e7d36ee76'...
+
+2025-11-24 16:25:57,135 - INFO - Response generated successfully using tool: get_weather
+2025-11-24 16:26:17,676 - INFO -  Received query: 'whats the weather in bangalore'
+2025-11-24 16:26:18,579 - INFO -  Tool selected: get_weather
+2025-11-24 16:26:18,579 - INFO - Input: {'city': 'bangalore'}
+2025-11-24 16:26:21,871 - INFO -  Tool finished. Output preview: content='bangalore: ⛅️  +27°C\n' name='get_weather' tool_call_id='95ac5893-8fab-4f33-962c-11de7217947f'...
+
+2025-11-24 16:26:22,775 - INFO - Response generated successfully using tool: get_weather
+2025-11-24 16:26:28,376 - INFO -  Received query: 'addand information requests.'
+2025-11-24 16:26:29,530 - INFO - Response generated successfully using tool: get_weather
+2025-11-24 16:26:49,379 - INFO -  Received query: 'add 3 4 and 5 and 5'
+2025-11-24 16:26:50,536 - INFO - Response generated successfully using tool: get_weather
+2025-11-24 16:27:04,155 - INFO -  Received query: 'add 2, 3 and 4?'
+2025-11-24 16:27:05,121 - INFO - Response generated successfully using tool: get_weather
+2025-11-24 16:27:31,513 - INFO -  Received query: 'multiply 3 and 4 and 5'
+2025-11-24 16:27:32,578 - INFO - Response generated successfully using tool: get_weather
+2025-11-24 16:28:13,004 - ERROR - Error: 
+Traceback (most recent call last):
+  File "C:\Users\Chaithra.naik\OneDrive - VCTI\Desktop\MCP\MCP\client.py", line 124, in run_agent
+    query = input("\n Enter your query: ").strip()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+EOFError
+2025-11-24 16:28:13,006 - INFO -  Closing LangGraph Agent...
+2025-11-24 16:28:13,006 - INFO -  Agent closed successfully.

@@ -1,0 +1,5 @@
+2025-11-24 15:42:02,333 - __main__ - INFO - Logging started. Log file: logs/server_20251124_154202.log
+2025-11-24 15:42:02,354 - __main__ - INFO - Starting MCP Server with stdio transport...
+2025-11-24 15:42:02,365 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-24 15:42:03,821 - httpx - INFO - HTTP Request: POST http://10.0.4.49:8001/chatbot/chatbot/query "HTTP/1.1 200 OK"
+2025-11-24 15:42:12,785 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
